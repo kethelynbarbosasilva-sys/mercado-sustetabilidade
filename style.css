@@ -1,0 +1,135 @@
+/* style.css */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background:#fff5f5;
+  color:#333;
+}
+
+/* HEADER */
+
+header{
+  background:#b30000;
+  color:white;
+  text-align:center;
+  padding:30px;
+}
+
+header h1{
+  font-size:3rem;
+}
+
+/* HERO */
+
+.hero{
+  height:70vh;
+  background:url('https://images.unsplash.com/photo-1542838132-92c53300491e?q=80&w=1400&auto=format&fit=crop') center/cover;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.overlay{
+  background:rgba(179,0,0,0.75);
+  padding:40px;
+  border-radius:15px;
+  text-align:center;
+  color:white;
+}
+
+.overlay h2{
+  font-size:2rem;
+  margin-bottom:20px;
+}
+
+/* BOTÃO */
+
+button{
+  background:white;
+  color:#b30000;
+  border:none;
+  padding:12px 25px;
+  border-radius:8px;
+  font-size:1rem;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#ffcccc;
+}
+
+#mensagem{
+  margin-top:20px;
+  font-size:1.1rem;
+  font-weight:bold;
+}
+
+/* CARDS */
+
+.mercado{
+  padding:50px 20px;
+  text-align:center;
+}
+
+.mercado h2{
+  color:#b30000;
+  margin-bottom:30px;
+  font-size:2rem;
+}
+
+.cards{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.card{
+  background:white;
+  width:260px;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+  transition:0.3s;
+  border-top:6px solid #b30000;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+}
+
+.card h3{
+  color:#b30000;
+  margin-bottom:15px;
+}
+
+/* FOOTER */
+
+footer{
+  background:#b30000;
+  color:white;
+  text-align:center;
+  padding:15px;
+  margin-top:30px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+
+  header h1{
+    font-size:2rem;
+  }
+
+  .overlay h2{
+    font-size:1.5rem;
+  }
+
+}
